@@ -31,7 +31,7 @@ The upload process will log each Key Item into a region based on where the rando
 
 There are three different trackers available for you, two of which are playable and cater to different types of players. Click the link of each to view each tracker's wiki page:
 
-* Classic - This tracker has a wider layout and is complete with all tracker and map references to help you through a seed.
+* [[Classic|Classic Tracker]] - This tracker has a wider layout and is complete with all tracker and map references to help you through a seed.
 * Compact - This tracker has a more compact layout and assumes that the runner is more familiar with the regions used in the tracker.
 * Spectator - This tracker is streamlined so viewers of a race can quickly see a player's progress as they play
 
