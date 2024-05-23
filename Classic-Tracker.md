@@ -1,8 +1,8 @@
 # Classic Points Hint Tracker Overview
 
 [Revealing Region Points](#revealing-region-points)<br />
-[Using The Tracker](#using-the-tracker)
-[References](#references)
+[Using The Tracker](#using-the-tracker)<br />
+[References](#references)<br />
 [Additional Info](#additional-info)
 
 Once your spoiler file is uploaded and settings have been chosen, a table will appear with each row being a region where a key item could be placed in the ROM. Beside the name of each region is the remaining number of points of Key Items contained in that region, as well as an empty space for you to put found items in. Some items may have already been placed in this empty space. If so, it means those items were not randomized (ie. they're vanilla) or you have started with them (such as the Bicycle).
