@@ -25,7 +25,7 @@ At any time, you can toggle the reveal mode by clicking the `Show/Hide Region Po
 
 As you play your ROM, you can note the region where you found a Key Item by dragging the item's icon from the items table on the right into the appropriate region slot on the table on the left. For example, if you found the Boulder Badge in Cherrygrove Mart, drag the Boulder Badge icon from the 9 row of the right items table into Region #1's row on the table on the left.
 
-You can note, that when you drop the icon into a revealed region's row in the table, the Points Left value of that region will decrease based on the value of the item you placed there. If you ever make a mistake, you can always freely drag icons from region rows to other region rows, or even back to the available items table on the right.
+You can note, that when you drop the icon into a revealed region's row in the table, the Points Left value of that region will decrease based on the value of the item you placed there. If you ever make a mistake, you can always freely drag icons from region rows to other region rows, or even back to the available items table on the right. You can also right-click an item in its region row to quickly send it back into its available item row.
 
 Additionally, when an item is added into any region row, a small number in the bottom right corner of the row will appear and sum up the total value of all the items placed in that region.
 
