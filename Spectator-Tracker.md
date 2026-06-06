@@ -2,6 +2,8 @@
 
 Upon initializing the game, you'll be presented with a mostly blank screen showing the game name and a message saying that the game is waiting for players to join. Once any player connects to your game, the tracker will show. This tracker is a read-only tracker that is designed to show you all of the progress each connected player has made within their own tracker.
 
+<img width="905" height="685" alt="image" src="https://github.com/user-attachments/assets/6d4c167f-97b7-4a39-8b49-c0c61dac08a3" />
+
 ## Similarities
 
 This tracker has certain functionality that is the same as the Compact tracker and has the familiarity of the item order of the EmoTracker for Pokémon Crystal. This includes:
