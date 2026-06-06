@@ -1,5 +1,7 @@
 # Classic Points Hint Tracker Overview
 
+<img width="1037" height="847" alt="image" src="https://github.com/user-attachments/assets/88e41547-af6b-4ee3-9847-528d08d03c34" />
+
 [Revealing Region Points](#revealing-region-points)<br />
 [Using The Tracker](#using-the-tracker)<br />
 [References](#references)<br />
@@ -18,7 +20,7 @@ Finally, you can access the In-Game menu via the green button in the top right c
 ## Revealing Region Points
 The total number of points of Key Items for each region will remain hidden with `??`. Every time you find a 9-point item in your game and place them into the region table (see Using The Tracker below), a region's remaining point value will be revealed and bolded according to the ordering you chose when initiating the tracker. If you replace the 9-point item back into the item table, the last region's remaining point value that was revealed will become hidden again and will also be the next region to reveal its point value when another 9-point item is placed in the table.
 
-At any time, you can toggle the reveal mode by clicking the `Show/Hide Region Points` in the In-Game menu, which will reveal all remaining point values of all regions. If you are hiding the region points via this button, the regions that have already been revealed with 9-point items found will not become hidden.<br />
+At any time, you can toggle the reveal mode by clicking the `Show/Hide Region Points` in the in-game Menu, which will reveal all remaining point values of all regions. If you are hiding the region points via this button, the regions that have already been revealed with 9-point items found will not become hidden.<br />
 **Note:** This option is not available if you are playing in a hosted game.
 
 ## Using The Tracker
@@ -29,7 +31,11 @@ You can note, that when you drop the icon into a revealed region's row in the ta
 
 Additionally, when an item is added into any region row, a small number in the bottom right corner of the row will appear and sum up the total value of all the items placed in that region.
 
-Instead of dragging, you can also click items in any list to move them to a different list. Clicking an item will bring up a black border around the clicked item. As well, any logical slot that item can be placed will highlight in green (a region showing `??` is always assumed to have enough points to fit the item). Clicking a green section will place the selected item in that slot. To deselect a selected item, click anywhere outside the region table or the available item table.
+<img width="567" height="731" alt="image" src="https://github.com/user-attachments/assets/be4ddf67-5533-4dfc-8094-e1a2e07f0cc9" />
+
+Instead of dragging, you can also click items in any list to move them to a different list. Clicking an item will bring up a black border around the clicked item. As well, any logical slot that item can be placed will highlight in green (a region showing `??` is always assumed to have enough points to fit the item). Clicking a green section will place the selected item in that slot. To deselect a selected item, click anywhere outside the region table or the available item table. (It's hard to see in the screenshot, but the Plainbadge is selected)
+
+<img width="1030" height="146" alt="image" src="https://github.com/user-attachments/assets/fc94b2dd-6363-4d57-b19d-32ae33678414" />
 
 You can also highlight an item that has been placed in a region row, which is handy for co-op races where you might get info from your partner about an item you do not have yet. To highlight a placed item, click the item twice when it is in a region row. A small red border will appear around the item. To de-highlight it, simply click the item twice again and the border will disappear.
 
@@ -42,6 +48,8 @@ Underneath the available items table is a small section containing various refer
 * **Johto Map:** A map of Johto displaying the boundaries of the Johto regions. (1-12)
 * **Kanto Map:** A map of Kanto displaying the boundaries of the Kanto regions. (13-16)
 * **Text Regions:** A list of all the regions and the major locations contained within them, including routes and dungeons.
+
+<img width="434" height="505" alt="image" src="https://github.com/user-attachments/assets/4cf15471-52b4-4893-8cb4-e488e450b2f6" />
 
 ## Additional Info
 
