@@ -9,6 +9,8 @@ This tracker works for use with most versions of the Item Randomizer and has bee
 [Hosting and Joining Games](#hosting-and-joining-games)
 
 ## Initiating The Tracker
+<img width="545" height="514" alt="image" src="https://github.com/user-attachments/assets/a3a50743-de12-4084-849b-deba57522c74" />
+
 In order to start the tracker, you will need to upload the spoiler log you received when you generated your ROM through the Item Randomizer. The page with this tracker should have popped up a settings dialog where you can first input your spoiler log. If it didn't, click the New Game button to bring it up. You will not be able to start the tracker until a spoiler log file is uploaded.
 
 After uploading your spoiler log, you can choose your settings for how you want the region points to be revealed (see Revealing Region Points below for details on how regions are revealed). You can choose between having them revealed in a random order, in descending order (highest total points to lowest total points), or in ascending order (lowest total points to highest total points). If you don't want to play with the revealing game mode, leave the above drop-down alone and check off the "Start with region points revealed?" checkbox. (You can change this later via the In-Game menu)
@@ -16,6 +18,8 @@ After uploading your spoiler log, you can choose your settings for how you want 
 Additionally, you can choose which tracker layout you'd like to play with. See below for information about each tracker type.
 
 There also is a button for customizing the point values of each key item in the tracker in this initial settings dialog. Clicking the Customize Item Points button will bring up a secondary dialog where you can set the point value for each item individually rather than rely on its default value (see below for the default values). It is important to note that some of these items have their point value improved based on certain randomizer modifiers added to your seed, so make sure you note these items. They are indicated by a red line under their icon.
+
+<img width="560" height="696" alt="image" src="https://github.com/user-attachments/assets/ab21f813-9137-4052-8a55-ef3854a4224d" />
 
 The upload process will log each Key Item into a region based on where the randomizer placed it in the ROM. If a Key Item has not been randomized (ie. does not appear in the spoiler log), the tracker assumes that the Key Item has been placed in its vanilla location. Each Key Item has been assigned a default point value based on its usefulness to defeating Red:
 
@@ -25,7 +29,7 @@ The upload process will log each Key Item into a region based on where the rando
 * **3 Points:** Useless Key Items that don't provide checks, like Silver Wing, Blue Card*, or Rods
 
 
-*Both Blue Card and Coin Case get upgraded to 5-point items if the appropriate Modifiers have been turned on (namely, Buena Items and Game Corner respectively)
+*Blue Card is an example of a Key Item that gets its point value if the appropriate Modifiers have been turned on (namely, Buena Items). In this case, it becomes 5 points instead of 3.
 
 ## Tracker Overviews
 
@@ -41,6 +45,8 @@ The Points Hint Tracker also has the ability to connect multiple players togethe
 
 There are some additional options to configure when setting up a game to host:
 
+<img width="543" height="464" alt="image" src="https://github.com/user-attachments/assets/e4fba8bb-34f8-4e1d-80ad-1a17633665ad" />
+
 * **Player Name:** Your name. This is public to all players when they connect.
 * **Host Game As Spectator:** If you plan to spectate this game instead of playing with the players, check this box off. If checked, you will get a specific _**Spectator Tracker**_ that lets you see every player's progress as they play.
 * **Game Name:** The name of the game being hosted. This is public to all players when they connect and should be used to give the players a reminder of the modifiers being used (ex. Max FIR Shopsanity Race)
@@ -49,6 +55,7 @@ There are some additional options to configure when setting up a game to host:
 Players will not be able to connect with your hosted game until you have clicked the Start Game button in the modal. It is advisable to share the Host ID after you have started the game so connections are smooth.
 
 If you are a player joining a hosted game, your options are much more limited (as the host will provide you with all necessary info to run your seed):
+<img width="541" height="451" alt="image" src="https://github.com/user-attachments/assets/d866c420-cef5-4e49-8f8f-9d32f2818b3d" />
 
 * **Player Name:** Your name. This is public to all players and the host.
 * **Host ID:** The ID used to connect to the game's Host.
